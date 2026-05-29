@@ -49,7 +49,7 @@ app.notFound((c) => {
 app.onError((err, c) => {
   console.error(`[ERROR] ${c.req.method} ${c.req.url}:`, err);
   return c.json(
-    { error: { code: 'INTERNAL_ERROR', message: '服务器内部错误' } },
+    { error: { code: 'INTERNAL_ERROR', message: err.message || '服务器内部错误' } },
     500
   );
 });
