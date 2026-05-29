@@ -1,0 +1,12 @@
+name = "keykeep-api"
+main = "src/index.ts"
+compatibility_date = "2024-12-01"
+
+[vars]
+CORS_ORIGIN = "https://keykeep-web.pages.dev"
+JWT_SECRET = "dev-only-secret-change-in-production-32chars!"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "keykeep-db"
+database_id = "local-dev-placeholder"  # 部署时通过 `wrangler d1 create keykeep-db` 获取并填入
